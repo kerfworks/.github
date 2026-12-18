@@ -1,11 +1,25 @@
 <p align="center">
+  <img src="./assets/kerfworks-banner.png" alt="Kerfworks — Local-first desktop tools, built to fit." width="100%">
+</p>
+
+<p align="center">
+  <sub>Runs on your own PC &nbsp;·&nbsp; No accounts or telemetry &nbsp;·&nbsp; Free &amp; open source</sub>
+</p>
+
+### Featured — [Seamline](https://github.com/kerfworks/seamline)
+
+<p align="center">
   <a href="https://github.com/kerfworks/seamline">
     <img src="./assets/seamline-banner.jpg" alt="Seamline: one wallpaper spanning two monitors of different sizes, lined up at the seam" width="100%">
   </a>
 </p>
 
-Small, fast, local-first desktop tools that do one thing well.
+One wallpaper across monitors of different sizes, heights, or scaling, lined up cleanly at the seam. Free for Windows 10 &amp; 11, with local AI upscaling.
 
-Right now that's **[Seamline](https://github.com/kerfworks/seamline)**: one wallpaper across monitors of different sizes and heights, lined up at the seam. Free for Windows, with AI upscaling that runs on your own PC.
-
-[Support Seamline on Ko-fi](https://ko-fi.com/seamline)
+<p>
+  <a href="https://github.com/kerfworks/seamline"><img src="https://img.shields.io/badge/Explore-Seamline-1f2328?style=for-the-badge&logo=github&logoColor=white" alt="Explore Seamline"></a>
+  &nbsp;
+  <a href="https://github.com/kerfworks/seamline/releases/latest"><img src="https://img.shields.io/badge/Download_for_Windows-F28C1B?style=for-the-badge&logo=windows&logoColor=white" alt="Download for Windows"></a>
+  &nbsp;
+  <a href="https://ko-fi.com/seamline"><img src="https://img.shields.io/badge/Support_on_Ko--fi-FF5E5B?style=for-the-badge&logo=kofi&logoColor=white" alt="Support on Ko-fi"></a>
+</p>

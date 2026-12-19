@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="https://github.com/kerfworks/wallpaper-align">
-    <img src="./assets/wallpaper-align-banner.jpg" alt="Wallpaper Align: one wallpaper spanning two monitors of different sizes, lined up at the seam" width="100%">
+    <img src="./assets/wallpaper-align-banner.jpg?v=2" alt="Wallpaper Align: one wallpaper spanning two monitors of different sizes, lined up at the seam" width="100%">
   </a>
 </p>
 

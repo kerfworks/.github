@@ -6,18 +6,18 @@
   <sub>Runs on your own PC &nbsp;·&nbsp; No accounts or telemetry &nbsp;·&nbsp; Free &amp; open source</sub>
 </p>
 
-### Featured — [Wallpaper Align](https://github.com/kerfworks/wallpaper-align)
+### Featured — [Lintel: Wallpaper Align](https://github.com/kerfworks/wallpaper-align)
 
 <p align="center">
   <a href="https://github.com/kerfworks/wallpaper-align">
-    <img src="./assets/wallpaper-align-banner.jpg?v=2" alt="Wallpaper Align: one wallpaper spanning two monitors of different sizes, lined up at the seam" width="100%">
+    <img src="./assets/wallpaper-align-banner.jpg?v=3" alt="Lintel: one wallpaper spanning two monitors of different sizes, lined up at the seam" width="100%">
   </a>
 </p>
 
 One wallpaper across monitors of different sizes, heights, or scaling, lined up cleanly at the seam. Free for Windows 10 &amp; 11, with local AI upscaling.
 
 <p>
-  <a href="https://github.com/kerfworks/wallpaper-align"><img src="https://img.shields.io/badge/Explore-Wallpaper_Align-1f2328?style=for-the-badge&logo=github&logoColor=white" alt="Explore Wallpaper Align"></a>
+  <a href="https://github.com/kerfworks/wallpaper-align"><img src="https://img.shields.io/badge/Explore-Lintel-1f2328?style=for-the-badge&logo=github&logoColor=white" alt="Explore Lintel"></a>
   &nbsp;
   <a href="https://github.com/kerfworks/wallpaper-align/releases/latest"><img src="https://img.shields.io/badge/Download_for_Windows-F28C1B?style=for-the-badge&logo=windows&logoColor=white" alt="Download for Windows"></a>
   &nbsp;
